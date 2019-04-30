@@ -1,4 +1,4 @@
 ### native interfaces to platform libraries via swig /jni
 
-* [[linux.hello_c]]
-* [[linux.sqlite]]
+* [[swig.hello_c]]
+* [[swig.sqlite]]
