@@ -2,7 +2,7 @@
 
 [[Frame.png]]
 
-```{.scala}
+```scala
 package frame
 
 import scala.collection.mutable.Map
