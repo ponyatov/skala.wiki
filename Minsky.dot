@@ -1,0 +1,23 @@
+digraph {
+rankdir=LR;
+Frame -> Primitive
+	Primitive -> Symbol
+	Primitive -> String
+	Primitive -> Number
+		Number -> Integer
+			Integer -> Hex
+			Integer -> Bin
+Frame -> Container
+	Container -> Stack
+	Container -> Dict
+	Container -> Vector
+Frame -> Active
+	Active -> Cmd
+	Active -> Seq
+	Active -> VM
+Frame -> Meta
+	Meta -> Module
+	Meta -> File
+	Meta -> Class
+	Meta -> Function -> Method
+}
