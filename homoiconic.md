@@ -2,7 +2,7 @@
 
 I tried to learn and grok Lisp/Scheme many many times without any progress, in the result, I go my own way:
 
-* I took [[Python]] with all its community support and a huge amount of libraries, and use it as an implementation core (see next)
+* I took [[Scala]] with all its community support and a huge amount of libraries, and use it as an implementation core (see next)
 * Implement homoiconic type system, represents any executable code (*it can be **non-sequential** in principle*: FSM and DataFlow definitions for example)
 * Use [[FORTH]] stack/vocabulary model, command line interface and programming style, not for programming, but to define executable structure constructions from the command line.
 
