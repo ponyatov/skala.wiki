@@ -12,3 +12,6 @@ wiki (en): https://github.com/ponyatov/skala/wiki
 * based on Marvin Minsky [[frame model]]
 * **Java-friendly** for enterprise/production applications
   - [[jx]] Java extensions library
+* native interfaces to platform libraries via [[swig]] /jni
+  - [[swig.sqlite]]
+
