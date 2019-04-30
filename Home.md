@@ -9,5 +9,5 @@ wiki (en): https://github.com/ponyatov/skala/wiki
 
 * [[homoiconic]]
 * [[metaprogramming]]
-* based on Marvin Minsky [[Frame|frame.Frame]] model
+* based on Marvin Minsky [[frame model]]
 * **Java-friendly** for enterprise/production applications
