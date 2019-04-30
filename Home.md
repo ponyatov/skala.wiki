@@ -11,3 +11,4 @@ wiki (en): https://github.com/ponyatov/skala/wiki
 * [[metaprogramming]]
 * based on Marvin Minsky [[frame model]]
 * **Java-friendly** for enterprise/production applications
+  - [[jx]] Java extensions library
