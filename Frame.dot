@@ -1,0 +1,7 @@
+digraph {
+rankdir=LR;
+Frame -> Primitive
+Frame -> Container
+Frame -> Active
+Frame -> Meta
+}
