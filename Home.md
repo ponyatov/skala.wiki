@@ -13,5 +13,5 @@ wiki (en): https://github.com/ponyatov/skala/wiki
 * **Java-friendly** for enterprise/production applications
   - [[jx]] Java extensions library
 * native interfaces to platform libraries via [[swig]] /jni
-  - [[swig.sqlite]]
+  - [[linux.sqlite]]
 
