@@ -26,3 +26,7 @@ class Frame(T: String = "frame", V: String) {
   
 }
 ```
+
+```scala
+new Frame("hello", "world")         //> res0: frame.Frame = <hello:world>
+```
