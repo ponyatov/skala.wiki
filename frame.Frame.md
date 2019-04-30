@@ -20,7 +20,9 @@ class Frame(T: String = "frame", V: String) {
   var nest  = ArrayBuffer[Frame]()
   
   override def toString = head()
-  def head(prefix:String = "") = s"$prefix<$typez:$value>"
+                                    /** short object dump in <type:value> form */
+  def head(prefix:String = "") = 
+    s"$prefix<$typez:$value>"
   
 }
 ```
