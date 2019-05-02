@@ -1,0 +1,1 @@
+a cross-compiler is a compiler which runs on `$HOST` system and builds a binary machine code for `$TARGET` system with other hardware architecture
