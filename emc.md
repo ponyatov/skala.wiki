@@ -1,3 +1,3 @@
 # ANSI C'89 code generation
 
-[[ISO_IEC_9899.pdf]]
+standard draft [ISO/IEC 9899:TC2](https://github.com/ponyatov/skala/wiki/ISO_IEC_9899.pdf)
